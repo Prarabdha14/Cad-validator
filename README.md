@@ -4,7 +4,7 @@ A modular rule-based CAD validation system designed as a Hackathon proof-of-conc
 
 ---
 
-## 📁 Project Architecture
+##  Project Architecture
 
 The workspace strictly follows a modular pipeline flow:
 
@@ -16,7 +16,7 @@ The workspace strictly follows a modular pipeline flow:
 
 ---
 
-## ⚙️ Setup & Execution
+##  Setup & Execution
 
 ### 1. Requirements
 
