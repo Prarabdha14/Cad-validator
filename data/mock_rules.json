@@ -1,0 +1,15 @@
+{
+  "rules": [
+    {
+      "feature": "thickness",
+      "min": 1.5,
+      "standard": "ISO 2768"
+    },
+    {
+      "feature": "hole_diameter",
+      "min": 2.0,
+      "max": 5.0,
+      "standard": "ISO 13920"
+    }
+  ]
+}

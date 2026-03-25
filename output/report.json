@@ -1,0 +1,16 @@
+{
+    "status": "COMPLETED",
+    "compliance_summary": {
+        "total_violations": 1
+    },
+    "violations": [
+        {
+            "feature": "thickness",
+            "value": 1.1,
+            "limit": 1.5,
+            "standard": "ISO 2768",
+            "fix": "Increase thickness to 1.5mm",
+            "risk_score": 0.27
+        }
+    ]
+}
